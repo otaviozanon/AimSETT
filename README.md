@@ -1,6 +1,10 @@
-# AimSETT
+<div align="center">
+
+# 🎯 AimSETT
 
 Browser-based aim trainer with 3 modes (Flicking, Tracking, Speed), a real-time HUD, and post-match performance analysis.
+</div>
+
 
 ## Stack
 
